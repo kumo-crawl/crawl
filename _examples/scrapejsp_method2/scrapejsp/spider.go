@@ -9,7 +9,6 @@ import (
 	"github.com/kumo-crawl/crawl/pkg/core"
 )
 
-// open is auto-called by goscrapy during engine startup
 func (s *Spider) Open(ctx context.Context) {
 	req := s.Request(ctx).
 		Url("https://jsonplaceholder.typicode.com/todos/1")

@@ -48,4 +48,4 @@ func init() {
 const REDIS_ADDR = "localhost:6379"
 const REDIS_USER = "default"
 const REDIS_PASSWORD = ""
-const REDIS_KEY = "goscrapy:distributed_example"
+const REDIS_KEY = "kumo-crawl:distributed_example"

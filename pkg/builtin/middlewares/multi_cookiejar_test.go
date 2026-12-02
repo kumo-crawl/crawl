@@ -132,7 +132,7 @@ func RunWithCookieJar(t *testing.T, key string) {
 	found := false
 
 	for _, cookie := range respOneCookies {
-		if strings.ToLower(cookie.Name) == "x-goscrapy-server-req-"+key && strings.ToLower(cookie.Value) == "single_host_req_"+key {
+		if strings.ToLower(cookie.Name) == "x-kumo-crawl-server-req-"+key && strings.ToLower(cookie.Value) == "single_host_req_"+key {
 			found = true
 			break
 		}

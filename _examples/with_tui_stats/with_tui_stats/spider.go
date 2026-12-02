@@ -9,7 +9,6 @@ import (
 	"github.com/kumo-crawl/crawl/pkg/core"
 )
 
-// open is auto-called by goscrapy during engine startup
 func (s *Spider) Open(ctx context.Context) {
 	// for each request we must call NewRequest() and never reuse it
 	req := s.Request(ctx).Url(s.baseUrl)
